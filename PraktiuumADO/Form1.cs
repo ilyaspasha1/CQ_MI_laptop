@@ -118,7 +118,7 @@ namespace PraktiuumADO
             MessageBox.Show("SKS Updated!");
             conn.Close();
         }
-
+        //adding dosen
         private void Dosen_Click(object sender, EventArgs e)
         {
             Koneksi();
