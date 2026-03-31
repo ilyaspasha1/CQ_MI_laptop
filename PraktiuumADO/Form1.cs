@@ -127,7 +127,7 @@ namespace PraktiuumADO
             txtHasil.Text = cmd.ExecuteScalar().ToString();
             conn.Close();
         }
-
+        //btnUpdateSKS_Click
         private void btnUpdateSKS_Click(object sender, EventArgs e)
         {
             Koneksi();
