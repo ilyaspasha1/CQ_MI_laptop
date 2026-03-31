@@ -130,6 +130,7 @@ namespace PraktiuumADO
         //btnUpdateSKS_Click
         private void btnUpdateSKS_Click(object sender, EventArgs e)
         {
+            // Error handling logic
             Koneksi();
             conn.Open();
             string query = "UPDATE MataKuliah SET SKS = 4 WHERE KodeMK = 'IF210101'";
