@@ -20,6 +20,7 @@ namespace PraktiuumADO
         {
             InitializeComponent();
         }
+        //datbase
         private void Koneksi()
         {
             
