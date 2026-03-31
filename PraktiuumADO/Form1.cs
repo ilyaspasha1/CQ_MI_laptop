@@ -81,7 +81,7 @@ namespace PraktiuumADO
                 MessageBox.Show(ex.Message);
             }
         }
-
+        //btnUpdate_Click
         private void btnUpdate_Click(object sender, EventArgs e)
         {
             try
