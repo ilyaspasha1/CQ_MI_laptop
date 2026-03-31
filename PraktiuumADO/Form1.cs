@@ -26,7 +26,7 @@ namespace PraktiuumADO
             string connString = @"Data Source=DESKTOP-DT7CEOV\ILYAS;Initial Catalog=DBAkademikADO;Integrated Security=True";
             conn = new SqlConnection(connString);
         }
-
+        // Connection method
         private void button1_Click(object sender, EventArgs e)
         {
             try
