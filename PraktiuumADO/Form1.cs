@@ -1,4 +1,4 @@
-﻿
+﻿// Project setup and database connectivity
 using System.Data.SqlClient;
 using System;
 using System.Collections.Generic;
