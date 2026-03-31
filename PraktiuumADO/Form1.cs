@@ -102,7 +102,7 @@ namespace PraktiuumADO
                 MessageBox.Show(ex.Message);
             }
         }
-
+        //btnHitungDosen_Click
         private void button2_Click(object sender, EventArgs e)
         {
 
