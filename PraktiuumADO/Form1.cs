@@ -41,7 +41,7 @@ namespace PraktiuumADO
                 MessageBox.Show(ex.Message);
             }
         }
-
+        // btnHitungMhs_Click
         private void btnHitungMhs_Click(object sender, EventArgs e)
         {
             try
